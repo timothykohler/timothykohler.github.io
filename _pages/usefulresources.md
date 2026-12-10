@@ -21,6 +21,8 @@ Resources for applied research economists that I find useful.
 * Grant McDermott's resources on [data science for economists](https://github.com/uo-ec607/lectures) and his selection of [guides and software tools](https://grantmcdermott.com/software/).
 * Giacomo Battiston and Jared Gars' course on using [Git for economics research](https://leap.unibocconi.eu/resources/courses/git-for-research-in-economics).
 * Paul Goldsmith-Pinkham's guide to setting up [GitHub Copilot in VS Code with LaTeX, Stata, and R extensions](https://paulgp.substack.com/p/setting-up-github-copilot-and-vscode).
+* Jesse Lastunen's [AI for Economists](https://policy.fi/ai-econ/), a curated and regularly updated collection of resources on using AI and large language models in economics research, from research papers and courses to coding guides and tools.
+* Paul Goldsmith-Pinkham's [Substack](https://paulgp.substack.com/archive?sort=top), including posts on using AI tools in economics research.
 
 ## Data
 
