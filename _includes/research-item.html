@@ -1,0 +1,22 @@
+{% assign p = include.item %}
+<div class="pub">
+  <p class="pub__title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+  {% if p.coauthors and p.coauthors.size > 0 %}
+  <p class="pub__authors">with {% for a in p.coauthors %}{% assign link = site.data.coauthors[a] %}{% if link %}<a href="{{ link }}">{{ a }}</a>{% else %}{{ a }}{% endif %}{% if forloop.rindex == 2 %} and {% elsif forloop.last == false %}, {% endif %}{% endfor %}</p>
+  {% endif %}
+  {% if p.venue or p.details %}
+  <p class="pub__venue">{% if p.venue %}<em>{{ p.venue }}</em>{% if p.details %}, {% endif %}{% endif %}{{ p.details }}</p>
+  {% endif %}
+  {% if p.status %}<p class="pub__status">{{ p.status }}</p>{% endif %}
+  {% if p.abstract or p.links %}
+  <div class="pub__actions">
+    {% for l in p.links %}<a class="pub__btn" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+    {% if p.abstract %}
+    <details class="pub__abstract">
+      <summary class="pub__btn">Abstract</summary>
+      <div class="pub__abstract-text">{{ p.abstract | markdownify }}</div>
+    </details>
+    {% endif %}
+  </div>
+  {% endif %}
+</div>

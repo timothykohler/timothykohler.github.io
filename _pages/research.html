@@ -1,0 +1,34 @@
+---
+layout: archive
+title: "Research"
+permalink: /research/
+author_profile: true
+description: "Journal articles, book chapters, and working papers by Tim Köhler on labour markets, social protection, education, and technological change in South Africa and other developing countries."
+redirect_from:
+  - /publications/
+  - /workingpapers/
+---
+
+{% assign r = site.data.research %}
+
+<nav class="section-jump">
+  <a href="#journal-articles">Journal articles</a>
+  <a href="#book-chapters">Book chapters</a>
+  <a href="#working-papers">Working papers</a>
+  {% if r.work_in_progress.size > 0 %}<a href="#work-in-progress">Work in progress</a>{% endif %}
+  <a href="{{ site.baseurl }}/policy/">Policy reports &rarr;</a>
+</nav>
+
+<h2 id="journal-articles">Journal articles</h2>
+{% for item in r.journal_articles %}{% include research-item.html item=item %}{% endfor %}
+
+<h2 id="book-chapters">Book chapters</h2>
+{% for item in r.book_chapters %}{% include research-item.html item=item %}{% endfor %}
+
+<h2 id="working-papers">Working papers</h2>
+{% for item in r.working_papers %}{% include research-item.html item=item %}{% endfor %}
+
+{% if r.work_in_progress.size > 0 %}
+<h2 id="work-in-progress">Work in progress</h2>
+{% for item in r.work_in_progress %}{% include research-item.html item=item %}{% endfor %}
+{% endif %}

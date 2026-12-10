@@ -218,6 +218,13 @@
 
   li {
     white-space: nowrap;
+
+    @include breakpoint($large) {
+      // let long items (e.g. affiliations) wrap with a hanging indent
+      white-space: normal;
+      padding-left: 1.5em;
+      text-indent: -1.5em;
+    }
   }
 
   a {

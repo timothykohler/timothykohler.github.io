@@ -1,0 +1,90 @@
+/* ==========================================================================
+   Research listings (Research and Policy pages)
+   ========================================================================== */
+
+.pub {
+  margin: 0 0 1.4em;
+  padding-left: 0.9em;
+  border-left: 3px solid $border-color;
+
+  p {
+    margin: 0;
+    line-height: 1.45;
+  }
+}
+
+.pub__title {
+  font-weight: bold;
+
+  a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.pub__authors,
+.pub__venue,
+.pub__status {
+  font-size: 0.9em;
+  color: $dark-gray;
+}
+
+.pub__status {
+  font-weight: bold;
+}
+
+.pub__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-top: 0.45em;
+}
+
+.pub .pub__btn {
+  display: inline-block;
+  padding: 0.1em 0.65em;
+  font-size: $type-size-6;
+  line-height: 1.6;
+  color: $link-color;
+  border: 1px solid $link-color;
+  border-radius: 3px;
+  text-decoration: none;
+  cursor: pointer;
+  list-style: none;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &:hover {
+    color: #fff;
+    background-color: $link-color;
+    text-decoration: none;
+  }
+}
+
+.pub__abstract[open] {
+  flex-basis: 100%;
+
+  .pub__abstract-text {
+    margin-top: 0.5em;
+    font-size: $type-size-5;
+  }
+}
+
+.section-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1.2em;
+  margin-bottom: 1.5em;
+  font-size: 0.9em;
+}
+
+.archive h2 {
+  margin-top: 1.5em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid $border-color;
+}

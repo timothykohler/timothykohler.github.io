@@ -1,2 +1,8 @@
 _site/
-
+.DS_Store
+.claude/
+.sass-cache/
+.jekyll-cache/
+Gemfile.lock
+vendor/
+.bundle/
