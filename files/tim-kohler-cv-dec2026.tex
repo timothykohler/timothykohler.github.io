@@ -1,0 +1,808 @@
+%-------------------------
+% Resume in Latex
+% Author: Tim Kohler (using code from Aras Gungore)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontawesome}
+\usepackage{hyperref}
+\input{glyphtounicode}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=blue,      
+    urlcolor=blue,
+    }
+
+%---------- FONT OPTIONS ----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+
+\newcommand{\resumeSubheading}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeSubheadingThree}[8]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+      \textit{\small#7} & \textit{\small #8} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+
+\newcommand{\resumeSubSubheading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeEducationHeading}[8]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+      \textit{\small#7} & \textit{\small #8} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeOrganizationHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \textit{\small#3}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%---------- HEADING ----------
+
+\begin{center}
+    \textbf{\Large \scshape Tim Köhler} \\ \vspace{0.4cm}
+    \small
+    \faMobile \hspace{.5pt} \href{tel:27216507397}{+27 216507397} 
+    $|$
+    \faAt \hspace{.5pt} \href{mailto:tim.kohler@uct.ac.za}{tim.kohler@uct.ac.za}
+    $|$
+    \faUser \hspace{.5pt} \href{https://timothykohler.github.io}{Website}
+    $|$
+    \faGoogle \hspace{.5pt} \href{https://scholar.google.com/citations?user=yH9INqwAAAAJ&hl=en}{Google Scholar}
+    %$|$
+   % \faTwitterSquare \hspace{.5pt} \href{https://twitter.com/TimothyKohler}{Twitter}
+    $|$
+    \faMapMarker \hspace{.5pt} \href{https://www.google.com/maps/place/Cape+Town/@-33.915099,18.3264138,10z/data=!3m1!4b1!4m6!3m5!1s0x1dcc500f8826eed7:0x687fe1fc2828aa87!8m2!3d-33.9248685!4d18.4240553!16zL20vMDF5ajI?entry=ttu}{Cape Town, South Africa} \\
+    
+    \vspace{0.4cm}
+    
+    CV version: December 2026
+    
+\end{center}
+
+%----------- EDUCATION -----------
+
+\section{Education}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+    
+    \resumeEducationHeading
+      {University of Cape Town}{Cape Town, South Africa}
+      {PhD, Economics (Supervisor: Prof Haroon Bhorat)}{2020 \textbf{--} 2024}
+      {Dissertation title: COVID-19 and labour market inequality in South Africa}{Part-time}
+      {}{}
+    
+    \resumeEducationHeading
+      {Stellenbosch University}{Stellenbosch, South Africa}
+      {Master of Commerce, Economics (Supervisors: Prof Ingrid Woolard \& Dr Debra Shepherd)}{2019}
+      {Bachelor of Commerce Honours, Economics (cum laude)}{2018}
+      {Bachelor of Commerce}{2015 \textbf{--} 2017}
+      
+      \vspace{0.4cm}
+      
+     \resumeEducationHeading
+      {St Benedict's College}{Johannesburg, South Africa}
+      {National Senior Certificate}{2013}
+      {}{}
+      {}{}
+      
+     \vspace{-0.8cm}
+    
+  \resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+\iffalse
+\section{Skills}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        
+        \textbf{Languages:}{ Stata; \LaTeX} \\ \vspace{3pt}
+        
+        \textbf{Technologies:}{ GitHub; Visual Studio Code; Microsoft Office Suite} \\ \vspace{3pt}
+        
+        \textbf{Data analysis:}{ Household survey and administrative data management, visualisation, and analysis; applied micro-econometrics with cross-sectional and panel data; causal inference} \\ \vspace{3pt}
+        
+    }}
+  \resumeSubHeadingListEnd
+\fi
+
+%----------- EXPERIENCE -----------
+
+\section{Experience}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+
+   \resumeSubheadingThree
+      {Development Policy Research Unit, University of Cape Town}{Cape Town, South Africa}
+      {Senior Research Officer}{Jan 2026 \textbf{--} present}
+      {Junior Research Fellow}{May 2022 \textbf{--} Dec 2025}
+      {Junior Research Analyst}{Dec 2019 \textbf{--} Apr 2022}
+
+ \vspace{0.4cm}
+ 
+      \resumeSubheading
+      {The World Bank}{South Africa}
+      {Consultant, Social Protection and Jobs Global Practice}{March 2025 \textbf{--} present}
+      {}{}
+      
+  \vspace{0.05cm}
+
+    \resumeSubheading
+      {UNU-WIDER}{Helsinki, Finland}
+      {Visiting Scholar}{April 2025 \textbf{--} June 2025}
+      {}{}
+      
+ \vspace{0.05cm}
+
+    \resumeSubheading
+      {GetSmarter and MIT Sloan}{Virtual}
+      {Assessor, Economics for Business Online Short Course}{Jul 2020 \textbf{--} Dec 2023}
+      {}{}
+
+ \vspace{0.05cm}
+
+    \resumeSubheading
+      {Research for Socio-Economic Policy, Stellenbosch University}{Stellenbosch, South Africa}
+      {Research Assistant}{Feb 2019 \textbf{--} Nov 2019}
+      {}{}
+
+ \vspace{0.05cm}
+
+    \resumeSubheading
+      {South African Reserve Bank}{Pretoria, South Africa}
+      {Research Intern, Economic Research and Statistics Department}{Nov 2018 \textbf{--} Dec 2018}
+      {}{}
+
+ \vspace{0.05cm}
+
+    \resumeSubheading
+      {Stellenbosch University}{Stellenbosch, South Africa}
+      {Departmental Assistant, Department of Economics}{Jan 2018 \textbf{--} July 2018}
+      {Departmental Tutor, Department of Economics}{Jan 2017 \textbf{--} Nov 2018}
+
+ \vspace{0.4cm}
+
+    \resumeSubheading
+      {Private Tutor}{Stellenbosch, South Africa}
+      {Private individual and group undergraduate-level economics tutor}{Jan 2017 \textbf{--} Oct 2019}
+      {}{}
+
+ \vspace{-0.4cm}
+ 
+   \resumeSubHeadingListEnd
+
+\newpage
+
+%----------- AWARDS & ACHIEVEMENTS -----------
+
+\section{Awards}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+
+    \textbf{National Research Foundation (NRF) Y1 Rating:}{ Awarded through independent international peer review. (Effective January 2026)} \\ \vspace{3pt}
+
+    \textbf{Economics Society of South Africa's Founder's Medal:}{ Awarded to the graduate with the best-rated PhD thesis in economics in South Africa. (2025)} \\ \vspace{3pt}
+    
+        \textbf{DataFirst's Francis Wilson Memorial Prize:}{ Awarded for a published, peer-reviewed journal article in the area of development that makes innovative use of publicly available data. (2024)} \\ \vspace{3pt}
+
+        \textbf{Economics Society of South Africa's Founder's Medal:}{ Awarded to the graduate with the best-rated Honours thesis in economics in South Africa. (2019)} \\ \vspace{3pt}
+
+        \textbf{Genesis Analytics' Certificate of Achievement:}{ Awarded to the top three performing undergraduate economics students at Stellenbosch University. (2019)} \\ \vspace{3pt}
+      }}
+\resumeSubHeadingListEnd
+        
+%----------- PUBLICATIONS -----------
+
+\section{Publications}
+    \vspace{3pt}
+    
+\textbf{\large Journal articles}
+
+\vspace{5pt}
+
+\begin{enumerate}
+
+\small
+
+\item Bhorat, H. and \textbf{K\"ohler, T.} (2025). \href{https://doi.org/10.1016/j.eneco.2024.108119}{Watts happening to work? The labour market effects of South Africa's electricity crisis}. \textit{Energy Economics}, 142, Article 108119.
+
+\vspace{5pt}
+
+\item Bhorat, H. and \textbf{K\"ohler, T.} (2025). \href{https://doi.org/10.1016/j.worlddev.2024.106889}{The labour market effects of cash transfers to the unemployed: Evidence from South Africa}. \textit{World Development}, 188, Article 106889.
+
+\vspace{5pt}
+
+\item Buttenheim, A. M., \textbf{K\"ohler, T.}, Eyal, K. and Maughan-Brown, B. (2024). \href{https://doi.org/10.1080/10810730.2024.2399568}{The effects of behaviorally informed messages on COVID-19 vaccination intentions and behavior: Evidence from randomized survey experiments in South Africa}. \textit{Journal of Health Communication}, 29(10): 603-622.
+
+\vspace{5pt}
+
+\item Eyal, K., Maughan-Brown, B, Njozela, L., \textbf{K\"ohler, T.}, Ingle, K.P., Brophy, T.S.L. and Buttenheim, A. M. (2023). \href{https://doi.org/10.1186/s12889-023-16584-w}{Correlates of COVID-19 vaccination intentions and opinions about mandates among four groups of adults in South Africa with distinct vaccine intentions: Evidence from a large national survey}. \textit{BMC Public Health}, 23(1767): 1-12.
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.}, Bhorat, H., Hill, R. and Stanwix, B. (2023). \href{https://doi.org/10.1186/s12651-022-00329-0}{Lockdown stringency and employment formality: Evidence from the COVID-19 pandemic in South Africa}. \textit{Journal for Labour Market Research}, 57(3): 1-28. 
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.} and Hill, R. (2022). \href{https://doi.org/10.1080/0376835X.2022.2057927}{Wage subsidies and COVID-19: The distribution and dynamics of South Africa's TERS policy}. \textit{Development Southern Africa}, 39(5): 689-721.
+
+\vspace{5pt}
+
+\item Burger, R., \textbf{K\"ohler, T.}, Golos, A.M., Buttenheim, A.M., English, R., Tameris, M. and Maughan-Brown, B. (2022). \href{https://doi.org/10.1186/s12889-022-12826-5}{Longitudinal changes in COVID-19 vaccination intent among South African adults: evidence from the NIDS-CRAM panel survey, February to May 2021}. \textit{BMC Public Health}, 22(422): 1-10. 
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.} (2022). \href{https://doi.org/10.1080/0376835X.2020.1845614}{Class size and learner outcomes in South African schools: The role of school socioeconomic status}. \textit{Development Southern Africa}, 39(2): 126-150. 
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.}, English, R. and Christian, C. (2021). \href{https://www.hst.org.za/publications/South%20African%20Health%20Reviews/Chapter26_SAHR21_04022022_OD.pdf}{Trends in COVID-19 public health intervention adherence and vaccine hesitancy in South Africa: 2020-2021}. \textit{South African Health Review 2021.}
+
+\end{enumerate}
+
+\vspace{5pt}
+
+\textbf{\large Book chapters}
+
+\vspace{5pt}
+
+\begin{enumerate}
+
+\small
+
+\item Allen Whitehead, C., Bhorat, H., Hill, R., \textbf{K\"ohler, T.} and Steenkamp, F. (2026). ‘\href{https://cup.columbia.edu/book/the-future-of-work-in-developing-countries/9780231220330/}{Automation and deindustrialisation in the South African manufacturing sector}’ In Jayadev, A., Noman, A. and Stiglitz, J. E. (eds)  \textit{The Future of Work in Developing Countries}, Columbia University Press.
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.}, Hill R. and Bhorat, H. (2025). ‘\href{https://doi.org/10.1093/9780198909453.003.0007
+}{Wage subsidies and job retention in a developing country: Evidence from South Africa}’ In Jouste, M., Kanbur, R., Pirttilä, J. and Rattenhuber, P. (eds) \textit{Poor Protection: The Role of Taxes and Social Benefits in the Developing World During Crises}. United Nations University World Institute for Development Economics Research and Oxford University Press.
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.}, Bhorat, H., Hill R. and Stanwix, B. (2022). ‘\href{https://doi.org/10.1007/978-3-031-10576-0_6}{The Short-Term Labor Market Effects of South Africa’s National COVID-19 Lockdown}’ In Qobo, M., Soko, M. and Ngwenya, N. X. (eds) \textit{The Future of the South African Political Economy Post-COVID 19}. Palgrave Macmillan, Cham.
+
+\end{enumerate}
+
+%----------- WORKING PAPERS AND REPORTS -----------
+
+\section{Working papers and reports}
+    \vspace{3pt}
+
+\begin{enumerate}
+
+\small
+
+\item de la Vega, R., \textbf{K\"ohler, T.}, Martins-Neto, A., and Ngidi, S. (2026). Automation and inequality within firms: Evidence from the manufacturing sector in South Africa. Southern Africa - Towards Inclusive Economic Development (SA-TIED) Working Paper 298 / WIDER Working Paper 2026/61. Helsinki: UNU-WIDER.
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.} and Oosthuizen, M. (2026). Progress and persistence: Intergenerational educational mobility and the evolving role of race in South Africa. Southern Africa - Towards Inclusive Economic Development (SA-TIED) Working Paper 296 / WIDER Working Paper 2026/56. Helsinki: UNU-WIDER.
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.}, Bhorat, H. and Stanwix, B. (2026). Cash transfers and labour supply under structural unemployment. WIDER Working Paper 19/2026. Helsinki: UNU-WIDER.
+\vspace{5pt}
+
+\item Bhorat, H., \textbf{K\"ohler, T.}, Steenkamp, F. and Kumwenda, M. (2026). Job Creation and Destruction in Rwanda’s Formal Sector: Evidence from Administrative Tax Data. International Growth Centre Working Paper. 
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.} (2024). A Paradox of Progress: Rising Education and Unequal Labour Market Returns in Post-Apartheid South Africa. Research on Socio-Economic Policy Covid-Generation Working Paper. RESEP, Stellenbosch University.
+\vspace{5pt}
+
+\item Bhorat, H., Stanwix, B. and \textbf{K\"ohler, T.} (2024). Measuring the Impact of the 2024 National Minimum Wage Increase. Report for South Africa's National Minimum Wage Commission. Pretoria: Department of Employment and Labour. 
+\vspace{5pt}
+
+\item Bhorat, H. and \textbf{K\"ohler, T.} (2024). The labour market effects of cash transfers to the unemployed: Evidence from South Africa. Development Policy Research Unit Working Paper 202405. DPRU, University of Cape Town.
+\vspace{5pt}
+
+\item Bhorat, H., \textbf{K\"ohler, T.}, and Monnakgotla, J. (2024). Social Security Coverage among the Working-Age Population in South Africa. Report for South Africa’s Department of Employment and Labour. Development Policy Research Unit Working Paper. DPRU, University of Cape Town.
+\vspace{5pt}
+
+\item Bhorat, H. and \textbf{K\"ohler, T.} (2024). Watts happening to work? The labour market effects of South Africa's electricity crisis. Southern Africa - Towards Inclusive Economic Development (SA-TIED) Working Paper 227 / WIDER Working Paper 2024/20. Helsinki: UNU-WIDER.
+\vspace{5pt}
+
+\item Bhorat, H., Stanwix, B. and \textbf{K\"ohler, T.} (2024). Measuring the Impact of the 2023 National Minimum Wage Increase. Report for South Africa's National Minimum Wage Commission. Pretoria: Department of Employment and Labour. 
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.} and Bhorat, H. (2023). Wages and wage inequality during the COVID-19 pandemic in South Africa. Development Policy Research Unit Working Paper 202308. DPRU, University of Cape Town.
+\vspace{5pt}
+
+    \item \textbf{K\"ohler, T.}, Bhorat, H., and Hill, R. (2023). The effect of wage subsidies on job retention in a developing country: Evidence from South Africa. WIDER Working Paper 2023/114. Helsinki: UNU-WIDER.
+    \vspace{5pt}
+    
+    \item Bhorat, H., \textbf{K\"ohler, T.}, and Monnakgotla, J. (2023). Social Security Coverage among the Working-Age Population in South Africa. Report for South Africa’s Department of Employment and Labour. Pretoria: Department of Employment and Labour. 
+    \vspace{5pt}   
+    
+    \item Bhorat, H., Hill, R., \textbf{K\"ohler, T.}, Monnakgotla, J., and Steenkamp, F. (2023). Who are the Robots Coming For? The Evolving Task Content of Employment in South Africa. SARChI Industrial Development Working Paper Series WP 2023-06. SARChI Industrial Development, University of Johannesburg.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.}, Bhorat, H., and Hill, R. (2023). Wage Subsidies and Job Retention in a Developing Country: Evidence from South Africa. Development Policy Research Unit Working Paper 202302. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item Bhorat, H., \textbf{K\"ohler, T.}, and de Villiers, D. (2023). Can Cash Transfers to the Unemployed Support Economic Activity? Evidence from South Africa. Agence française de développement Research Paper No. 278.
+    \vspace{5pt}
+
+    \item Bhorat, H., \textbf{K\"ohler, T.}, and de Villiers, D. (2023). Can Cash Transfers to the Unemployed Support Economic Activity? Evidence from South Africa. Development Policy Research Unit Working Paper 202301. DPRU, University of Cape Town.
+    \vspace{5pt}
+    
+    \item Stanwix, B., \textbf{K\"ohler, T.}, Ruiters, I., and Bhorat, H. (2023). Investigating wage trends in South Africa: An assessment of the public sector wage bill. Report for the Financial and Fiscal Commission.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.}, Hill R., and Bhorat, H. (2022). The effect of wage subsidies on job retention: Evidence from South Africa during the COVID-19 pandemic. WIDER Working Paper 2022/114. Helsinki: UNU-WIDER.
+    \vspace{5pt}
+
+    \item Allen Whitehead, C., Bhorat, H., Hill, R., \textbf{K\"ohler, T.}, and Steenkamp, F. (2022). Expansion and Diversification in the MER Sector: Results from an Enterprise Survey. Development Policy Research Unit Working Paper 202203. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.}, Conyngham, D., Burger, R., and Burger, C. (2022). Targeted Health Warnings Amidst Extreme Inequality: Evidence from a Regression Discontinuity Design in South Africa. Available at SSRN 4006009.
+    \vspace{5pt}
+    
+   \item Stanwix, B., \textbf{K\"ohler, T.}, Baskaran, G., and Bhorat, H. (2022). Testing the means test: Social Assistance in South Africa in the time of COVID-19. Report for the Financial and Fiscal Commission.    
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.} and Hill, R. (2021). Wage subsidies and COVID-19: The distribution and dynamics of South Africa's TERS policy. Development Policy Research Unit Working Paper 202109. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item Bhorat, H. and \textbf{K\"ohler, T.} (2021). Casting the net wider: How South Africa's COVID-19 grant has reached the once forgotten. Econ3x3 Working Paper.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.} and Hill, R. (2021). The distribution and dynamics of South Africa's TERS policy: Results from NIDS-CRAM Waves 1 to 5. National Income Dynamics Study: Coronavirus Rapid Mobile Survey Wave 5 Policy Paper.
+    \vspace{5pt}
+
+    \item Burger, R., Maughan-Brown, B., \textbf{K\"ohler, T.}, English, R., and Tameris, M. (2021). A shot in the arm for South Africa - increased openness to accepting a COVID-19 vaccine: Evidence from NIDS-CRAM Waves 4 and 5. National Income Dynamics Study: Coronavirus Rapid Mobile Survey Wave 5 Policy Paper.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.} and Bhorat, H. (2021). Can cash transfers aid labour market recovery? Evidence from South Africa’s special COVID-19 grant. Development Policy Research Unit Working Paper 202108. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item Vogel, C., Maree, G., \textbf{K\"ohler, T.}, Stanwix, B., Bhorat, H., Sodi, T., Ubomba-Jaswa, E., Drimie, S., Mbhenyane, X., Symington, E., Adebayo, P., \& Ndinda, C. (2021). Chapter 5.3. Impact on vulnerable groups. South Africa Covid-19 Country Report [First edition]. DPME (Department of Planning, Monitoring and Evaluation), GTAC (Government Technical Advisory Centre) \& NRF (National Research Foundation), Pretoria: June.
+    \vspace{5pt}
+
+    \item Allen Whitehead, C., Bhorat, H., Hill, R., \textbf{K\"ohler, T.}, and Steenkamp, F. (2021). The Potential Employment Implications of the Fourth Industrial Revolution Technologies: The Case of the Manufacturing, Engineering and Related Services Sector. Development Policy Research Unit Working Paper 202106. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item Burger, R., Buttenheim, A., English, R., Maughan-Brown, B., \textbf{K\"ohler, T.}, and Tameris, M. (2021). COVID-19 vaccine hesitancy in South Africa: Results from NIDS-CRAM Wave 4. National Income Dynamics Study: Coronavirus Rapid Mobile Survey Wave 4 Policy Paper.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.}, Bhorat, H., Hill, R., and Stanwix, B. (2021). COVID-19 and the labor market: Estimating the employment effects of South Africa's national lockdown. Development Policy Research Unit Working Paper 202107. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.}, Bhorat, H., Hill, R., and Stanwix, B. (2021). COVID-19 and the labor market: Estimating the effects of South Africa's national lockdown. Wits School of Governance SA Future Economy Working Paper. WSG, University of the Witwatersrand.
+    \vspace{5pt}
+
+    \item Maughan-Brown, B., \textbf{K\"ohler, T.}, Burger, R., Christian, C., Rossouw, L., and English, R. (2021). COVID-19 risk perceptions, preventative behavior and COVID-fatigue during a lull in the epidemic in South Africa. National Income Dynamics Study: Coronavirus Rapid Mobile Survey Wave 3 Policy Paper.
+    \vspace{5pt}
+
+    \item Hill, R. and \textbf{K\"ohler, T.} (2021). Mind the gap: The distributional effects of South Africa's national lockdown on gender wage inequality. Development Policy Research Unit Working Paper 202101. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.} and Bhorat, H. (2020). Social assistance during South Africa’s national lockdown: Examining the COVID-19 grant, changes to the Child Support Grant, and post-October policy options. National Income Dynamics Study: Coronavirus Rapid Mobile Survey Wave 2 Policy Paper No. 9.
+    \vspace{5pt}
+
+    \item Hill, R. and \textbf{K\"ohler, T.} (2020). Mind the gap: Examining the effects of South Africa’s national lockdown on gender wage inequality. National Income Dynamics Study: Coronavirus Rapid Mobile Survey Wave 2 Policy Paper No. 7.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.} and Bhorat, H. (2020). Covid-19, social protection, and the labor market in South Africa: Are social grants being targeted at the most vulnerable? National Income Dynamics Study: Coronavirus Rapid Mobile Survey Wave 1 Policy Paper No. 6.
+    \vspace{5pt}
+
+    \item Bhorat, H., \textbf{K\"ohler, T.}, Oosthuizen, M., Stanwix, B., Steenkamp, F., and Thornton, A. (2020). The Economics of Covid-19 in South Africa: Early Impressions. Development Policy Research Unit Working Paper 202004. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item Bhorat, H., Thornton, A., \textbf{K\"ohler, T.}, and Oosthuizen, M. (2020). Jobs and COVID-19: Measuring Work Related Physical Interaction. Development Policy Research Unit Working Paper 202003. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.} (2020). Socioeconomic Status and Class Size in South African Secondary Schools. Stellenbosch Economic Working Paper No. 01/2020. Stellenbosch University.
+    \vspace{5pt}
+
+    \item \textbf{K\"ohler, T.} and de Wit, M. (2019). Economic Growth and Environmental Degradation: Investigating the existence of the environmental Kuznets curve for local and global pollutants in South Africa. Stellenbosch Economic Working Paper No. 04/2019. Stellenbosch University.
+
+\end{enumerate}
+
+%----------- POLICY BRIEFS -----------
+
+\section{Policy briefs}
+    \vspace{3pt}
+
+\begin{enumerate}
+
+\small
+
+    \item Bhorat, H., \textbf{K\"ohler, T.} and Stanwix, B. (forthcoming). South Africa’s informality paradox and what to do about it. Policy brief for the International Economic Partnership Programme. 
+    \vspace{5pt}
+
+    \item Bhorat, H., \textbf{K\"ohler, T.} and Stanwix, B. (forthcoming). An evaluation of the labour market effects of South Africa’s Social Relief of Distress grant. Policy brief for the International Economic Partnership Programme. 
+    \vspace{5pt}
+    
+    \item \textbf{K\"ohler, T.} (2025). The evolving returns to education in post-Apartheid South Africa. Research on Socio-Economic Policy Covid-Generation Policy Brief. RESEP, Stellenbosch University.
+    \vspace{5pt}
+    
+    \item \textbf{K\"ohler, T.} (2023). What we know about COVID-19 and the South African labor market. Research on Socio-Economic Policy Covid-Generation Research Note. RESEP, Stellenbosch University.
+    \vspace{5pt}
+
+    \item Bhorat, H., \textbf{K\"ohler, T.} and Stanwix, B. (2022). Non-Response Rates in the Quarterly Labour Force Survey during COVID-19: A Brief Commentary. Development Policy Research Unit Policy Brief 2022/56. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item Eyal, K., Maughan-Brown, B., Buttenheim, A., Ingle, K., Brophy, T., Njozela, L. and \textbf{K\"ohler, T.} (2022). COVID-19 Vaccine Survey (CVACS) Survey 2 Key Findings: Policy Brief. Southern Africa Labour and Development Research Unit, University of Cape Town. 
+    \vspace{5pt}
+    
+    \item Baskaran, G., Bhorat, H. and \textbf{K\"ohler, T.} (2020). South Africa’s Special COVID-19 Grant: A Brief Assessment of Coverage and Expenditure Dynamics. Development Policy Research Unit Policy Brief 20/55. DPRU, University of Cape Town.
+    \vspace{5pt}
+
+    \item Hill, R. and \textbf{K\"ohler, T.} (2020). Mind the gap: Examining the effects of South Africa’s national lockdown on gender wage inequality. National Income Dynamics Study: Coronavirus Rapid Mobile Survey Wave 2 Policy Brief No. 7.
+    \vspace{5pt}
+
+    \item Bhorat, H., \textbf{K\"ohler, T.}, Oosthuizen, M., Stanwix, B., Steenkamp, F. and Thornton, A. (2020). The Economics of Covid-19 in South Africa: Early Impressions. Development Policy Research Unit Policy Brief 20/54. DPRU, University of Cape Town.
+
+\end{enumerate}
+
+%----------- ONGOING PROJECTS -----------
+
+\section{Work in progress}
+  \vspace{3pt}
+
+\begin{itemize}
+  \item A randomised evaluation of a generative Artificial Intelligence (AI) tool on young jobseekers in South Africa (\textit{funded by Schmidt Sciences})
+  \item Household survey data collection in selected African countries on AI awareness, perceptions, and adoption (\textit{funded by the International Development Research Centre and the United Kingdom's Foreign, Commonwealth and Development Office})
+  \item A survey of South African firms on constraints to the adoption of a government wage subsidy (\textit{funded by CAPES})
+  \item The labour market effects of South Africa's National Minimum Wage (\textit{funded by South Africa's Department of Employment and Labour})
+  \item High unemployment and low informality in South Africa (\textit{funded by the United Kingdom's International Economic Partnership programme})
+  \item Job reallocation in Rwanda's formal economy (\textit{funded by the International Growth Centre})
+\end{itemize}
+
+%----------- MEDIA -----------
+
+\section{Media}
+    \vspace{3pt}
+
+\textbf{\large Op-eds}
+
+\vspace{5pt}
+
+\begin{enumerate}
+
+\small
+
+\item \textbf{K\"ohler, T.}, Stanwix, B. and Bhorat, H. (2026). ‘Promises and limits: What the SRD grant tells us about cash transfers in constrained labour markets’, \href{https://www.econ3x3.org/articles/promises-and-limits-what-srd-grant-tells-us-about-cash-transfers/}{Econ3x3}, September 2026. 
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.} (2025). ‘How have the returns to education evolved in post-apartheid South Africa?’, \href{https://www.econ3x3.org/article/how-have-returns-education-evolved-post-apartheid-south-africa}{Econ3x3}, April 2025. 
+
+\vspace{5pt}
+
+\item Bhorat, H. and \textbf{K\"ohler, T.} (2024). ‘Power cuts have hit South Africa’s labour market hard: the biggest toll has been on jobs – new research’, \href{https://www.wider.unu.edu/publication/watts-happening-work-labour-market-effects-south-africas-electricity-crisis-0}{UNU-WIDER}, \href{https://sa-tied.wider.unu.edu/article/watts-happening-to-work-the-labour-market-effects-of-south-africas-electricity-crisis-0}{SA-TIED}, \href{https://www.econ3x3.org/article/watts-happening-work-labour-market-effects-loadshedding}{Econ3x3}, \href{https://theconversation.com/power-cuts-have-hit-south-africas-labour-market-hard-the-biggest-toll-has-been-on-jobs-new-research-230793}{The Conversation Africa}, \href{https://www.timeslive.co.za/sunday-times-daily/news/2024-05-30-power-cuts-have-hit-south-africas-labour-market-hard-the-biggest-toll-has-been-on-jobs-new-research/}{TimesLive}, \href{https://www.businesslive.co.za/bd/life/2024-06-03-how-power-cuts-have-affected-employment/}{BusinessDay}, \href{https://businesstech.co.za/news/business/774719/how-load-shedding-killed-jobs-and-salaries-in-south-africa/#:~:text=On\%20average\%2C\%20periods\%20of\%20load,a\%20relationship\%20with\%20hourly\%20wages}{BusinessTech}, \href{https://www.moneyweb.co.za/news/south-africa/power-cuts-have-hit-sas-labour-market-hard/}{MoneyWeb}, \href{https://mybroadband.co.za/news/energy/539303-stage-4-power-cuts-destroyed-jobs-and-salaries.html}{MyBroadband}, \href{https://www.pressreader.com/south-africa/the-herald-south-africa/20240531/281775634291007}{The Herald}, \href{https://www.pressreader.com/south-africa/sowetan/20240531/281633900370441}{Sowetan}, and \href{https://www.pressreader.com/search?query=load\%20shedding\%20labour\%20market&in=ALL&orderBy=Relevance&searchFor=Articles}{The Citizen}, May 2024.
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.}, Bhorat, H. and Hill, R. (2023). ‘The COVID-19 TERS policy saved at least 2 million jobs - but not without some unintended results’, \href{https://www.wider.unu.edu/publication/covid-19-ters-policy-saved-least-2-million-jobs}{UNU-WIDER}, \href{https://www.wider.unu.edu/publication/covid-19-ters-policy-saved-least-2-million-jobs}{SA-TIED} and \href{https://www.econ3x3.org/article/covid-19-ters-policy-saved-least-2-million-jobs-not-without-some-unintended-results}{Econ3x3}, May 2023. 
+
+\vspace{5pt}
+
+\item Bhorat, H., \textbf{K\"ohler, T.} and de Villiers, D. (2023). ‘Special Covid-19 grants not only provided income relief – they also improved labour market outcomes’, \href{https://www.dailymaverick.co.za/article/2023-04-27-special-covid-grants-not-only-provided-income-relief-they-also-improved-labour-market-outcomes/}{Daily Maverick}, March 2023 and \href{https://www.econ3x3.org/article/special-covid-19-grants-not-only-provided-income-relief-they-also-improved-labour-market}{Econ3x3}, April 2023. 
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.} and Hill, R. (2022). ‘\href{https://www.econ3x3.org/article/did-ters-policy-save-jobs-during-covid-19-pandemic}{Did the TERS policy save jobs during the COVID-19 pandemic?}’, Econ3x3, June 2022. 
+
+\vspace{5pt}
+
+\item Bhorat, H. and \textbf{K\"ohler, T.} (2021). ‘\href{https://www.econ3x3.org/article/how-covid-19-grant-has-reached-once-forgotten}{How the COVID-19 grant has reached the once forgotten}’, Econ3x3, August 2021.
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.} and Hill, R. (2021). ‘\href{https://www.dailymaverick.co.za/article/2021-07-08-labour-market-ters-payment-period-should-be-extended-if-job-losses-are-to-be-minimised/}{Labour market: TERS payment period should be extended if job losses are to be minimised}’, Daily Maverick, July 2021. 
+
+\vspace{5pt}
+
+\item Burger, R., Maughan-Brown, B., \textbf{K\"ohler, T.}, Christian, C., Rossouw, L. and English, R. (2021). ‘\href{https://www.businesslive.co.za/fm/features/cover-story/2021-02-17-covid-fatigue-a-time-to-pull-together/}{Covid fatigue? Time to pull together}’, Financial Mail, February 2021. 
+
+\vspace{5pt}
+
+\item Bhorat, H. and \textbf{K\"ohler, T.} (2020). ‘\href{https://www.brookings.edu/blog/africa-in-focus/2020/11/20/lockdown-economics-in-south-africa-social-assistance-and-the-ramaphosa-stimulus-package/}{Lockdown economics in South Africa: Social assistance and the Ramaphosa stimulus package}’, Brookings, November 2020. 
+
+\vspace{5pt}
+
+\item Bhorat, H. and \textbf{K\"ohler, T.} (2020). ‘\href{https://www.thebrenthurstfoundation.org/news/did-covid-19-grants-work-survey-reveals-the-answer/}{Did COVID-19 grants work? Survey reveals the answer}’, The Brenthurst Foundation, October 2020. 
+
+\vspace{5pt}
+
+\item Bhorat, H. and \textbf{K\"ohler, T.} (2020). ‘\href{https://www.dailymaverick.co.za/article/2020-09-30-the-new-covid-19-social-relief-of-distress-grant-understanding-who-it-reached/}{The new COVID-19 Social Relief of Distress grant: Understanding who it reached}’, Daily Maverick, September 2020. 
+
+\vspace{5pt}
+
+\item Hill, R. and \textbf{K\"ohler, T.} (2020). ‘\href{https://www.dailymaverick.co.za/article/2020-09-30-womens-wage-woes-during-the-covid-19-lockdown/}{Women’s wage woes during the COVID-19 lockdown}’, Daily Maverick, September 2020. 
+
+\vspace{5pt}
+
+\item \textbf{K\"ohler, T.} (2020). ‘\href{https://www.businesslive.co.za/fm/features/2020-07-15-are-social-grants-reaching-the-people/}{Are social grants reaching the people?}’, Financial Mail, July 2020. 
+
+\end{enumerate}
+
+\vspace{5pt}
+
+\textbf{\large Media citations (selected)}
+
+\vspace{5pt}
+
+\begin{enumerate}
+
+\small
+
+\item ‘\href{https://www.timeslive.co.za/news/south-africa/2026-02-12-cape-town-researcher-wins-grant-to-test-ai-in-tackling-youth-unemployment/#google_vignette}{Cape Town researcher wins grant to test AI in tackling youth unemployment}’, Sunday Times, February 2026.
+
+\item ‘\href{https://www.businesslive.co.za/fm/features/2025-06-05-why-south-africas-universities-are-in-trouble/}{Why South Africa’s universities are in trouble}’, Financial Mail, June 2025.
+
+\item ‘\href{https://www.businesslive.co.za/bd/national/2025-01-15-noncompliance-with-minimum-wage-rising-study-finds/?utm_medium=Social&utm_source=Facebook&fbclid=IwY2xjawH0T9VleHRuA2FlbQIxMQABHR-RyjFXlldoBPs4CcM0AiI_nRXN25Nigy0-GX0CF8GTnWwwTS5oULVTNw_aem_FNu__Xf1W9eX6c7ktEl3Sw#Echobox=1736914368}{Noncompliance with minimum wage rising, study finds}’, Business Day, January 2025.
+
+\item ‘\href{https://www.news.uct.ac.za/article/-2024-08-26-award-winning-researcher-passionate-about-alleviating-economic-disparities}{Award-winning researcher passionate about alleviating economic disparities}’, UCT News, August 2024. 
+
+\vspace{5pt}
+
+\item ‘\href{https://www.iol.co.za/capetimes/news/ters-saved-2-million-jobs-during-covid-19-d1f03b5d-063a-4cd3-8190-d7b24379004f}{TERS saved 2 million jobs during Covid-19}’, Cape Times, June 2023. 
+
+\vspace{5pt}
+
+\item ‘\href{https://www.businesslive.co.za/bd/opinion/columnists/2023-04-04-duma-gqubule-ramaphosa-now-thinking-about-his-legacy/}{Ramaphosa now thinking about his legacy}’, Business Day, April 2023. 
+
+\vspace{5pt}
+
+\item ‘\href{https://www.dailymaverick.co.za/article/2023-03-27-beyond-grants-sa-is-tackling-inequality-and-stimulating-growth/}{Beyond social grants, SA is tackling inequality while stimulating economic growth – here’s how}’ (written by President Ramaphosa in his ‘From the Desk of the President’ weekly letter), Daily Maverick, March 2023. 
+
+\vspace{5pt}
+
+\item ‘\href{https://www.groundup.org.za/article/leaked-documents-show-how-government-wants-to-break-unemployment/}{Leaked documents show how government wants to tackle unemployment}’, GroundUp, September 2022. 
+\vspace{5pt}
+
+\item ‘\href{https://www.iol.co.za/capetimes/news/most-unvaccinated-plan-to-hold-firm-8837b997-b7b4-4ed7-a503-246e76a21710}{Most unvaccinated plan to hold firm}’, Cape Times, April 2022. 
+\vspace{5pt}
+
+\item ‘\href{https://www.timeslive.co.za/sunday-times/news/2021-10-03-its-about-the-elections-scientists-decry-ramaphosas-covid-19-gamble/}{It's about the elections: Scientists decry Ramaphosa's Covid-19 gamble}’, Sunday Times, October 2021. 
+\vspace{5pt}
+
+\item ‘\href{https://www.iol.co.za/capeargus/news/reintroduction-of-srd-grant-offers-renewed-hope-to-those-struggling-financially-c0712bb2-b1e6-4aee-9a7a-48e5f8787fd0}{Reintroduction of SRD grant offers renewed hope to those struggling financially}’, Cape Argus, July 2021. 
+\vspace{5pt}
+
+\item ‘\href{https://theconversation.com/covid-19-pandemic-has-triggered-a-rise-in-hunger-in-south-africa-164581}{COVID-19 pandemic has triggered a rise in hunger in South Africa}’, The Conversation, July 2021. 
+\vspace{5pt}
+
+\item ‘\href{https://mg.co.za/news/2021-07-14-no-livelihood-or-hope-the-warning-signs-of-violence/}{No livelihood or hope: The warning signs of violence}’, Mail \& Guardian, July 2021. 
+\vspace{5pt}
+
+\item ‘\href{https://mg.co.za/business/2021-06-29-r350-grant-a-ticket-into-the-labour-market-report/}{R350 grant: A ticket into the labour market — report}’, Mail \& Guardian, June 2021. 
+
+\vspace{5pt}
+
+\item ‘\href{https://www.timeslive.co.za/sunday-times-daily/news/2021-05-12-of-sa-jobs-lost-only-a-quarter-were-due-to-lockdown-itself-experts/}{Of SA jobs lost, only a quarter were due to lockdown itself: Experts}’, Sunday Times, May 2021. 
+\vspace{5pt}
+
+\item ‘\href{https://mg.co.za/business/2021-05-08-covid-kills-a-decade-of-employment-growth-in-sa/}{Covid kills a decade of employment growth in SA}’, Mail \& Guardian, May 2021. 
+\vspace{5pt}
+
+\item ‘\href{https://www.dailymaverick.co.za/article/2020-10-01-the-she-cession-covid-19-economy-kos-women-in-south-africa/}{The ‘she-cession’: Covid-19 economy KO’s women in South Africa}’, Daily Maverick, October 2020. 
+\vspace{5pt}
+
+\item ‘\href{https://www.dailymaverick.co.za/article/2020-09-30-post-covid-economy-resembles-a-post-war-landscape-as-joblessness-climbs-to-highest-ever/}{Post-Covid economy resembles a post-war landscape as joblessness climbs to highest ever}’, Daily Maverick, September 2020. 
+\vspace{5pt}
+
+\item ‘\href{https://www.iol.co.za/news/south-africa/gauteng/how-covid-19-lockdown-has-impacted-on-gender-wage-inequality-90db6abb-c990-4710-9524-f8e9e1381c94}{How Covid-19 lockdown has impacted on gender wage inequality}’, IOL, September 2020. 
+\vspace{5pt}
+
+\item ‘\href{https://www.groundup.org.za/article/covid-19-has-made-inequality-worse-researchers-find/}{Covid-19 has made inequality worse, researchers find}’, GroundUp, September 2020. 
+\vspace{5pt}
+
+\item ‘\href{https://www.engineeringnews.co.za/article/new-index-ranks-physical-interaction-aspect-of-covid-19-transmission-risk-across-occupations-2020-05-05/}{New index ranks physical-interaction aspect of Covid-19 transmission risk across occupations}’, Engineering News, May 2020. 
+
+\end{enumerate}
+
+\vspace{5pt}
+
+\textbf{\large Radio, television, podcasts (selected)}
+
+\vspace{5pt}
+
+\begin{enumerate}
+
+\small
+
+\item \href{https://iono.fm/e/1448267}{Interview on the labour market effects of South Africa's electricity crisis}, Hot Business with MoneyWeb, June 2024.
+
+\item \href{https://www.enca.com/analysis/watch-study-reveals-positive-impact-srd-grant}{Interview on the labour market effects of South Africa’s Social Relief of Distress grant}, eNCA, April 2023.  
+
+\vspace{5pt}
+
+\item \href{https://www.youtube.com/watch?v=HezIU2MBGxA}{Interview on the NIDS-CRAM Wave 5 findings}, Business Day TV, July 2021. 
+
+\vspace{5pt}
+
+\item \href{https://omny.fm/shows/power-business/while-sa-male-employment-is-back-to-pre-pandemic-l}{Interview on the NIDS-CRAM Wave 5 findings}, POWERFM, July 2021. 
+
+\vspace{5pt}
+
+\item \href{https://omny.fm/shows/power-business/extending-the-covid-19-relief-package-research-don}{Interview on South Africa’s COVID-19 relief package}, POWERFM, July 2021. 
+
+\vspace{5pt}
+
+\item \href{https://www.youtube.com/watch?v=yT8wr4eGOek&t=1s}{Interview on South Africa’s COVID-19 vaccine rollout}, eNCA, May 2021. 
+
+\vspace{5pt}
+
+\item \href{http://www.econrsa.org/podcasts/sas-labour-market-national-lockdown-severe-we-think?utm_source=twitter&utm_medium=sm&utm_campaign=24}{‘SA’s labour market: Is a national lockdown as severe as we think?’}, Economic Research Southern Africa podcast, May 2021. 
+
+\end{enumerate}
+
+%----------- CONFERENCES -----------
+
+\section{Conference presentations and invited talks}
+    \vspace{3pt}
+
+\begin{enumerate}[itemsep=2pt, topsep=0pt]
+
+\small
+
+\item October 2026: \textbf{Jobs and Development Conference 2026}, Hong Kong, China.
+\item July 2026: \textbf{Government Technical Advisory Centre (GTAC) Public Economics Conference}, Pretoria, South Africa.
+\item June 2026: \textbf{Invited seminar}, Leibniz University Hannover, Hannover, Germany.
+\item June 2026: \textbf{World Inequality Conference 2026}, Paris, France.
+\item March 2026: \textbf{SA-TIED Phase II Close-Out Conference}, Pretoria, South Africa.
+\item March 2026: \textbf{WIDER Development Conference 2026}, New Delhi, India.
+\item February 2026: \textbf{Invited seminar}, International Growth Centre, Kigali, Rwanda.
+\item September 2025: \textbf{Economic Society of South Africa (ESSA) 2025 Biennial Conference}, Somerset West, South Africa.
+\item August 2025: \textbf{Society for Institutional \& Organizational Economics (SIOE) 2025 Conference}, Sydney, Australia.
+\item June 2025: \textbf{WIDER Development Conference 2025}, Helsinki, Finland.
+\item May 2025: \textbf{Invited seminar}, University of Turku, Turku, Finland.
+\item April 2025: \textbf{Invited seminar}, UNU-MERIT, Maastricht, Netherlands.
+\item October 2024: \textbf{Jobs and Development Conference 2024}, Cairo, Egypt.
+\item October 2024: \textbf{Cornell Conference on Development Economics and Law}, Cornell University, New York, United States.
+\item September 2024: \textbf{Rare Voices in Economics Conference}, Geneva, Switzerland.
+\item March 2024: \textbf{CSAE Conference 2024: Economic Development in Africa}, Oxford, United Kingdom.
+\item November 2023: \textbf{Inequality, Work and Nature (IWN) Conference}, Cape Town, South Africa.
+\item September 2023: \textbf{Economic Society of South Africa (ESSA) 2023 Biennial Conference}, Pretoria, South Africa.
+\item August 2023: \textbf{5th International Conference on Applied Development Economics}, Lahore, Pakistan.
+\item July 2023: \textbf{3rd Annual University of Pretoria -- Stellenbosch University PhD Workshop in Economics}, Stellenbosch, South Africa.
+\item July 2023: \textbf{8th Conference of the Regulating for Decent Work Network}, Geneva, Switzerland.
+\item July 2023: \textbf{International Conference in Development Economics (ICDE) 2023}, Paris, France.
+\item June 2023: \textbf{Nordic Conference in Development Economics (NCDE) 2023}, Gothenburg, Sweden.
+\item March 2023: \textbf{Stakeholder Engagement: Employment Stimulus Programmes}, Cape Town, South Africa.
+\item February 2023: \textbf{National PhD Economics Conference}, East London, South Africa.
+\item February 2023: \textbf{BRICS Research Network Meeting}, Muldersdrift, South Africa.
+\item December 2022: \textbf{Jobs and Development Conference 2022}, Cape Town, South Africa.
+\item June/July 2022: \textbf{International Conference in Development Economics (ICDE) 2022}, Clermont-Ferrand, France.
+\item June 2022: \textbf{Working Group on African Political Economy (WGAPE) Annual Meeting 2022}, Kigali, Rwanda.
+\item September 2021: \textbf{UNU-WIDER Development Conference 2021}, Virtual.
+\item September 2021: \textbf{Jobs and Development Conference 2021}, Virtual.
+\item August 2021: \textbf{Government Technical Advisory Centre (GTAC) 5th Public Economics Winter School}, Virtual.
+\item August 2021: \textbf{Pan-African Scientific Research Council (PASRC) COVID-19 Conference}, Virtual.
+\item July 2021: \textbf{LSE Society for the Study of Economic Inequality (ECINEQ) PhD Workshop}, Virtual.
+\item June 2021: \textbf{International Association for Feminist Economics (IAFFE) 2021 Annual Conference}, Virtual.
+
+\end{enumerate}
+
+%----------- REFEREE SERVICE -----------
+
+\section{Referee service}
+    \vspace{3pt}
+
+  \resumeSubHeadingListStart
+    \item \textit{World Development, World Bank Economic Review, Feminist Economics, Energy Economics, South African Journal of Economics, Development Southern Africa, Sustainable Cities and Society}
+  \resumeSubHeadingListEnd
+
+%----------- REFERENCES -----------
+
+% \section{References}
+  % \vspace{2pt}
+  % \resumeSubHeadingListStart
+    % \item{References available upon request.}
+  % \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
