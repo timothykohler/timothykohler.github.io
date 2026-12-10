@@ -159,6 +159,9 @@ working_papers:
     venue: "International Growth Centre Working Paper RWA-25099"
     details: "2026"
     abstract: ""
+    links:
+      - label: Policy brief
+        url: https://www.theigc.org/sites/default/files/2026-07/Bhorat-Kohler-Steenkamp-Kumwenda-Policy-Brief-October-2025.pdf
 
   - title: "A paradox of progress: Rising education and unequal labour market returns in post-apartheid South Africa"
     url: https://resep.sun.ac.za/wp-content/uploads/2025/02/kohler_2024_paradox_of_progress_241212.pdf
@@ -311,6 +314,7 @@ policy_papers:
     abstract: ""
 
   - title: "Casting the net wider: How South Africa’s COVID-19 grant has reached the once forgotten"
+    url: https://www.econ3x3.org/articles/how-covid-19-grant-has-reached-once-forgotten/
     coauthors: [Haroon Bhorat]
     venue: "Econ3x3 Working Paper"
     details: "2021"
@@ -351,6 +355,13 @@ policy_briefs:
     coauthors: [Haroon Bhorat, Ben Stanwix]
     venue: "Policy brief for the International Economic Partnership Programme"
     details: "Forthcoming"
+    abstract: ""
+
+  - title: "Job creation and destruction in Rwanda’s formal sector"
+    url: https://www.theigc.org/sites/default/files/2026-07/Bhorat-Kohler-Steenkamp-Kumwenda-Policy-Brief-October-2025.pdf
+    coauthors: [Haroon Bhorat, Francois Steenkamp, Mphatso Kumwenda]
+    venue: "International Growth Centre Policy Brief RWA-25099"
+    details: "2025"
     abstract: ""
 
   - title: "The evolving returns to education in post-apartheid South Africa"
