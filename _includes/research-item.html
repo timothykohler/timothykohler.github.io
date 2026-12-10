@@ -1,4 +1,5 @@
 {% assign p = include.item %}
+{% assign abstract = p.abstract | strip %}
 <div class="pub">
   <p class="pub__title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
   {% if p.coauthors and p.coauthors.size > 0 %}
@@ -8,13 +9,13 @@
   <p class="pub__venue">{% if p.venue %}<em>{{ p.venue }}</em>{% if p.details %}, {% endif %}{% endif %}{{ p.details }}</p>
   {% endif %}
   {% if p.status %}<p class="pub__status">{{ p.status }}</p>{% endif %}
-  {% if p.abstract or p.links %}
+  {% if abstract != "" or p.links %}
   <div class="pub__actions">
     {% for l in p.links %}<a class="pub__btn" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
-    {% if p.abstract %}
+    {% if abstract != "" %}
     <details class="pub__abstract">
       <summary class="pub__btn">Abstract</summary>
-      <div class="pub__abstract-text">{{ p.abstract | markdownify }}</div>
+      <div class="pub__abstract-text">{{ abstract | markdownify }}</div>
     </details>
     {% endif %}
   </div>

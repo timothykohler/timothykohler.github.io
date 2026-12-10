@@ -3,9 +3,12 @@
    ========================================================================== */
 
 .pub {
-  margin: 0 0 1.4em;
-  padding-left: 0.9em;
-  border-left: 3px solid $border-color;
+  margin: 0 0 1.1em;
+  padding: 0.85em 1.1em 0.9em;
+  background-color: #fafbfc;
+  border: 1px solid $border-color;
+  border-left: 4px solid $link-color;
+  border-radius: 4px;
 
   p {
     margin: 0;
@@ -13,7 +16,8 @@
   }
 }
 
-.pub__title {
+.pub .pub__title {
+  margin-bottom: 0.35em;
   font-weight: bold;
 
   a {

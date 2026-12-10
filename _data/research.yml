@@ -10,7 +10,12 @@
 #   venue:     Journal, book, or working-paper series (shown in italics)
 #   details:   Year, volume, issue, editors, etc.
 #   status:    Optional status line, e.g. "Revise & resubmit, Journal of Development Economics"
-#   abstract:  Optional; shown in a collapsible "Abstract" toggle
+#   abstract:  Shown in a collapsible "Abstract" drop-down. Paste the text
+#              between the quotes; leave as "" to hide the drop-down. For long
+#              text you can also write:
+#                abstract: >
+#                  First line of the abstract...
+#                  continues here (indented).
 #   links:     Optional extra buttons, each with a label and url
 #              (e.g. Working paper version, Slides, Policy brief, Media, Replication files)
 # =====================================================================
@@ -21,6 +26,7 @@ journal_articles:
     coauthors: [Haroon Bhorat]
     venue: World Development
     details: "2025, Vol. 188, Article 106889"
+    abstract: ""
     links:
       - label: Working paper version
         url: https://commerce.uct.ac.za/sites/default/files/media/documents/commerce_uct_ac_za/1093/dpru-wp202405.pdf
@@ -30,6 +36,7 @@ journal_articles:
     coauthors: [Haroon Bhorat]
     venue: Energy Economics
     details: "2025, Vol. 142, Article 108119"
+    abstract: ""
     links:
       - label: Working paper version
         url: https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2024-20-labour-market-effects-South-Africa-electricity-crisis.pdf
@@ -39,24 +46,28 @@ journal_articles:
     coauthors: [Alison Buttenheim, Katherine Eyal, Brendan Maughan-Brown]
     venue: Journal of Health Communication
     details: "2024, Vol. 29, Issue 10"
+    abstract: ""
 
   - title: "Correlates of COVID-19 vaccination intentions and opinions about mandates among four groups of adults in South Africa with distinct vaccine intentions: Evidence from a large national survey"
     url: https://bmcpublichealth.biomedcentral.com/counter/pdf/10.1186/s12889-023-16584-w.pdf
     coauthors: [Katherine Eyal, Lindokuhle Njozela, Kim Ingle, Timothy Brophy, Alison Buttenheim, Brendan Maughan-Brown]
     venue: BMC Public Health
     details: "2023, Vol. 23, Issue 1767"
+    abstract: ""
 
   - title: "Lockdown stringency and employment formality: Evidence from the COVID-19 pandemic in South Africa"
     url: https://doi.org/10.1186/s12651-022-00329-0
     coauthors: [Haroon Bhorat, Robert Hill, Ben Stanwix]
     venue: Journal for Labour Market Research
     details: "2023, Vol. 57, Issue 3"
+    abstract: ""
 
   - title: "Wage subsidies and COVID-19: The distribution and dynamics of South Africa’s TERS policy"
     url: https://doi.org/10.1080/0376835X.2022.2057927
     coauthors: [Robert Hill]
     venue: Development Southern Africa
     details: "2022, Vol. 39, Issue 5"
+    abstract: ""
     links:
       - label: Earlier version (NIDS-CRAM policy paper)
         url: https://cramsurvey.org/wp-content/uploads/2021/07/7.-Kohler-T-_-Hill-R.-2021.-The-distribution-and-dynamics-of-South-Africa’s-TERS-policy-Results-from-NIDS-CRAM-WAves-1-to-5.pdf
@@ -66,17 +77,20 @@ journal_articles:
     coauthors: [Ronelle Burger, Aleksandra Golos, Alison Buttenheim, René English, Michele Tameris, Brendan Maughan-Brown]
     venue: BMC Public Health
     details: "2022, Vol. 22, Issue 422"
+    abstract: ""
 
   - title: "Class size and learner outcomes in South African schools: The role of school socioeconomic status"
     url: https://doi.org/10.1080/0376835X.2020.1845614
     venue: Development Southern Africa
     details: "2022, Vol. 39, Issue 2"
+    abstract: ""
 
   - title: "Trends in COVID-19 public health intervention adherence and vaccine hesitancy in South Africa: 2020–2021"
     url: https://journals.co.za/doi/pdf/10.10520/ejc-healthr-v2021-n1-a29
     coauthors: [René English, Carmen Christian]
     venue: South African Health Review
     details: "2021"
+    abstract: ""
 
 book_chapters:
   - title: "Automation and deindustrialisation in the South African manufacturing sector"
@@ -84,12 +98,14 @@ book_chapters:
     coauthors: [Caitlin Allen Whitehead, Haroon Bhorat, Robert Hill, Francois Steenkamp]
     venue: "The Future of Work in Developing Countries"
     details: "eds. A. Jayadev, A. Noman and J. E. Stiglitz. Columbia University Press, 2026"
+    abstract: ""
 
   - title: "Wage subsidies and job retention in a developing country: Evidence from South Africa"
     url: https://www.wider.unu.edu/publication/poor-protection
     coauthors: [Haroon Bhorat, Robert Hill]
     venue: "Poor Protection: The Role of Taxes and Social Benefits in the Developing World During Crises"
     details: "eds. M. Jouste, R. Kanbur, J. Pirttilä and P. Rattenhuber. UNU-WIDER and Oxford University Press, 2025"
+    abstract: ""
     links:
       - label: Working paper version
         url: https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2023-114-effect-of-wage-subsidies-on-job-retention-South-Africa.pdf
@@ -99,6 +115,7 @@ book_chapters:
     coauthors: [Haroon Bhorat, Robert Hill, Ben Stanwix]
     venue: "The Future of the South African Political Economy Post-COVID 19"
     details: "eds. M. Qobo, M. Soko and N. X. Ngwenya. Palgrave Macmillan, 2022"
+    abstract: ""
 
 working_papers:
   - title: "Automation and inequality within firms: Evidence from South Africa"
@@ -106,59 +123,69 @@ working_papers:
     coauthors: [Rafael de la Vega, Antonio Martins-Neto, Siphelele Ngidi]
     venue: "SA-TIED Working Paper / WIDER Working Paper 2026/61"
     details: "2026"
+    abstract: ""
 
   - title: "Progress and persistence: Race and intergenerational educational mobility in South Africa"
     url: https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2026-56-progress-persistence-intergenerational-educational-mobility-evolving-role-race-South-Africa.pdf
     coauthors: [Morne Oosthuizen]
     venue: "SA-TIED Working Paper / WIDER Working Paper 2026/56"
     details: "2026"
+    abstract: ""
 
   - title: "Cash transfers and labour supply under structural unemployment"
     url: https://www.wider.unu.edu/publication/cash-transfers-and-labour-supply-under-structural-unemployment
     coauthors: [Ben Stanwix, Haroon Bhorat]
     venue: "WIDER Working Paper 2026/19"
     details: "2026"
+    abstract: ""
 
   - title: "Job creation and destruction in Rwanda’s formal sector: Evidence from administrative tax data"
     url: https://www.theigc.org/publications/job-creation-and-destruction-rwandas-formal-sector-evidence-administrative-tax-data
     coauthors: [Haroon Bhorat, Francois Steenkamp, Mphatso Kumwenda]
     venue: "International Growth Centre Working Paper RWA-25099"
     details: "2026"
+    abstract: ""
 
   - title: "A paradox of progress: Rising education and unequal labour market returns in post-apartheid South Africa"
     url: https://resep.sun.ac.za/wp-content/uploads/2025/02/kohler_2024_paradox_of_progress_241212.pdf
     venue: "RESEP Covid-Generation Working Paper, Stellenbosch University"
     details: "2024"
+    abstract: ""
 
   - title: "Wages and wage inequality during the COVID-19 pandemic in South Africa"
     url: https://commerce.uct.ac.za/sites/default/files/media/documents/commerce_uct_ac_za/1093/DPRU%20WP%20202308.pdf
     coauthors: [Haroon Bhorat]
     venue: "DPRU Working Paper 202308, University of Cape Town"
     details: "2023"
+    abstract: ""
 
   - title: "Can cash transfers to the unemployed support economic activity? Evidence from South Africa"
     url: https://www.afd.fr/sites/afd/files/2023-03-02-12-20/Cash-Transfers-to-the-Unemployed_Economic-Activity_South-Africa.pdf
     coauthors: [Haroon Bhorat, David de Villiers]
     venue: "Agence Française de Développement Research Paper No. 278"
     details: "2023"
+    abstract: ""
 
   - title: "Who are the robots coming for? The evolving task content of employment in South Africa"
     url: https://www.uj.ac.za/wp-content/uploads/2021/10/sarchi-wp-2023-06-bhorat-et-al-may-2023.pdf
     coauthors: [Haroon Bhorat, Robert Hill, Jabulile Monnakgotla, Francois Steenkamp]
     venue: "SARChI Industrial Development Working Paper WP 2023-06, University of Johannesburg"
     details: "2023"
+    abstract: ""
 
   - title: "Targeted health warnings amidst extreme inequality: Evidence from a regression discontinuity design in South Africa"
     url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4006009
     coauthors: [Daryn Conyngham, Ronelle Burger, Cobus Burger]
     venue: "SSRN Working Paper"
     details: "2022"
+    abstract: ""
 
   - title: "Expansion and diversification in the MER sector: Results from an enterprise survey"
     url: https://commerce.uct.ac.za/sites/default/files/content_migration/commerce_uct_ac_za/1093/files/DPRU%2520WP202203.pdf
     coauthors: [Caitlin Allen Whitehead, Haroon Bhorat, Robert Hill, Francois Steenkamp]
     venue: "DPRU Working Paper 202203, University of Cape Town"
     details: "2022"
+    abstract: ""
 
 # Ongoing projects. Leave empty or add entries with just title + coauthors.
 work_in_progress: []
@@ -169,57 +196,67 @@ policy_reports:
     coauthors: [Haroon Bhorat, Ben Stanwix]
     venue: "Report for the Department of Employment and Labour and the National Minimum Wage Commission"
     details: "2024"
+    abstract: ""
 
   - title: "Measuring the impact of the 2023 National Minimum Wage increase"
     url: https://www.labour.gov.za/DocumentCenter/Reports/Annual%20Reports/National%20Minimum%20Wage%20Report/2023/National%20Minimum%20Wage%20Report%202023.pdf
     coauthors: [Haroon Bhorat, Ben Stanwix]
     venue: "Report for the Department of Employment and Labour and the National Minimum Wage Commission"
     details: "2024"
+    abstract: ""
 
   - title: "Social security coverage among the working-age population in South Africa"
     url: https://www.labour.gov.za/DocumentCenter/Research%20Documents/2023/Final%20Social%20Security%20Report.pdf
     coauthors: [Haroon Bhorat, Jabulile Monnakgotla]
     venue: "Report for the Department of Employment and Labour"
     details: "2023"
+    abstract: ""
 
   - title: "Investigating wage trends in South Africa: An assessment of the public sector wage bill"
     url: https://www.ffc.co.za/_files/ugd/b8806a_db0e9a8c316d47f18b4c664580dc10fe.pdf
     coauthors: [Ben Stanwix, Inger Ruiters, Haroon Bhorat]
     venue: "Report for the Financial and Fiscal Commission"
     details: "2023"
+    abstract: ""
 
   - title: "Inequality in Southern Africa: An assessment of the Southern African Customs Union"
     url: https://documents1.worldbank.org/curated/en/099125303072236903/pdf/P1649270c02a1f06b0a3ae02e57eadd7a82.pdf
     coauthors: [Haroon Bhorat, Ben Stanwix]
     venue: "Report for the World Bank"
     details: "2022"
+    abstract: ""
 
   - title: "Testing the means test: Social assistance in South Africa in the time of COVID-19"
     url: https://www.ffc.co.za/_files/ugd/b8806a_48173b592bb444bbac9a3f041d64a44c.pdf
     coauthors: [Ben Stanwix, Gracelin Baskaran]
     venue: "Report for the Financial and Fiscal Commission"
     details: "2022"
+    abstract: ""
 
   - title: "South Africa COVID-19 country report"
     url: https://www.dpme.gov.za/Documents/SA%20COVID-19%20Report.pdf
     coauthors: [Haroon Bhorat, Ben Stanwix]
     venue: "Report for the Department of Planning, Monitoring and Evaluation, the Government Technical Advisory Centre, and the National Research Foundation"
     details: "2021"
+    abstract: ""
 
   - title: "South Africa Economic Update: Building back better from COVID-19, with a special focus on jobs"
     url: https://documents1.worldbank.org/curated/en/161431626102808095/pdf/Building-Back-Better-from-COVID-19-with-a-Special-Focus-on-Jobs.pdf
     coauthors: [Haroon Bhorat, Ben Stanwix]
     venue: "Report for the World Bank"
     details: "2021"
+    abstract: ""
 
 policy_briefs:
   - title: "What we know about COVID-19 and the South African labor market"
     url: https://resep.sun.ac.za/wp-content/uploads/2023/08/2023-08-11-Kholer-COVID-and-labour-market_WEBSITE.pdf
     venue: "RESEP Covid-Generation Research Note, Stellenbosch University"
     details: "2023"
+    abstract: ""
 
   - title: "COVID-19 vaccine hesitancy in South Africa: Results from NIDS-CRAM Wave 4"
     url: https://cramsurvey.org/wp-content/uploads/2021/05/3.-Burger-R.-Buttenheim-A.-English-R.-Maughan-Brown-B.-Kohler-T.-_-Tameris-M.-2021.-COVID-19-vaccine-hesitancy-in-South-Africa-Results-from-NIDS-CRAM-Wave-4.pdf
     coauthors: [Ronelle Burger, Alison Buttenheim, René English, Brendan Maughan-Brown, Michele Tameris]
     venue: "NIDS-CRAM Wave 4 Policy Paper"
     details: "2021"
+    abstract: ""

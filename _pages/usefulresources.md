@@ -27,6 +27,6 @@ Resources for applied research economists that I find useful.
 * [DataFirst's Open Data Portal](https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/central/?page=1&sort_by=title&sort_order=asc&ps=15), which provides access to a wide range of individual-, household-, and firm-level microdata.
 * [EconData](https://www.econdata.co.za/signin), a database covering a wide range of South African macroeconomic data.
 
-## The profession
+## Publishing in economics
 
 * David McKenzie's annual summary of [data on development economics journals](https://blogs.worldbank.org/en/impactevaluations/the-state-of-development-journals-2024--quality--acceptance-rate).
