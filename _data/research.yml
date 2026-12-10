@@ -28,7 +28,7 @@ journal_articles:
     details: "2025, Vol. 188, Article 106889"
     abstract: ""
     links:
-      - label: Working paper version
+      - label: Working paper version (DPRU WP 202405)
         url: https://commerce.uct.ac.za/sites/default/files/media/documents/commerce_uct_ac_za/1093/dpru-wp202405.pdf
 
   - title: "Watts happening to work? The labour market effects of South Africa’s electricity crisis"
@@ -38,7 +38,7 @@ journal_articles:
     details: "2025, Vol. 142, Article 108119"
     abstract: ""
     links:
-      - label: Working paper version
+      - label: Working paper version (WIDER WP 2024/20)
         url: https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2024-20-labour-market-effects-South-Africa-electricity-crisis.pdf
 
   - title: "The effects of behaviorally informed messages on COVID-19 vaccination intentions and behavior: Evidence from randomized survey experiments in South Africa"
@@ -61,6 +61,11 @@ journal_articles:
     venue: Journal for Labour Market Research
     details: "2023, Vol. 57, Issue 3"
     abstract: ""
+    links:
+      - label: Working paper version (DPRU WP 202107)
+        url: https://ideas.repec.org/p/ctw/wpaper/202107.html
+      - label: Wits School of Governance WP
+        url: https://www.wits.ac.za/media/wits-university/faculties-and-schools/commerce-law-and-management/wits-school-of-governance/documents/COVID-19%20and%20the%20labour%20market-.pdf
 
   - title: "Wage subsidies and COVID-19: The distribution and dynamics of South Africa’s TERS policy"
     url: https://doi.org/10.1080/0376835X.2022.2057927
@@ -69,6 +74,8 @@ journal_articles:
     details: "2022, Vol. 39, Issue 5"
     abstract: ""
     links:
+      - label: Working paper version (DPRU WP 202109)
+        url: https://ideas.repec.org/p/ctw/wpaper/202109.html
       - label: Earlier version (NIDS-CRAM policy paper)
         url: https://cramsurvey.org/wp-content/uploads/2021/07/7.-Kohler-T-_-Hill-R.-2021.-The-distribution-and-dynamics-of-South-Africa’s-TERS-policy-Results-from-NIDS-CRAM-WAves-1-to-5.pdf
 
@@ -84,6 +91,9 @@ journal_articles:
     venue: Development Southern Africa
     details: "2022, Vol. 39, Issue 2"
     abstract: ""
+    links:
+      - label: Working paper version (Stellenbosch WP 01/2020)
+        url: https://www.ekon.sun.ac.za/wpapers/2020/wp012020
 
   - title: "Trends in COVID-19 public health intervention adherence and vaccine hesitancy in South Africa: 2020–2021"
     url: https://journals.co.za/doi/pdf/10.10520/ejc-healthr-v2021-n1-a29
@@ -107,8 +117,12 @@ book_chapters:
     details: "eds. M. Jouste, R. Kanbur, J. Pirttilä and P. Rattenhuber. UNU-WIDER and Oxford University Press, 2025"
     abstract: ""
     links:
-      - label: Working paper version
+      - label: Working paper version (WIDER WP 2023/114)
         url: https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2023-114-effect-of-wage-subsidies-on-job-retention-South-Africa.pdf
+      - label: DPRU WP 202302
+        url: https://commerce.uct.ac.za/sites/default/files/media/documents/commerce_uct_ac_za/1093/DPRU%20WP202302.pdf
+      - label: Earlier version (WIDER WP 2022/114)
+        url: https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2022-114-effect-wage-subsidies-job-retention-evidence-South-Africa-COVID-19-pandemic.pdf
 
   - title: "The short-term labor market effects of South Africa’s national COVID-19 lockdown"
     url: https://doi.org/10.1007/978-3-031-10576-0_6
@@ -165,6 +179,9 @@ working_papers:
     venue: "Agence Française de Développement Research Paper No. 278"
     details: "2023"
     abstract: ""
+    links:
+      - label: Also DPRU WP 202301
+        url: https://commerce.uct.ac.za/sites/default/files/media/documents/commerce_uct_ac_za/1093/DPRU%20WP202301.pdf
 
   - title: "Who are the robots coming for? The evolving task content of employment in South Africa"
     url: https://www.uj.ac.za/wp-content/uploads/2021/10/sarchi-wp-2023-06-bhorat-et-al-may-2023.pdf
@@ -187,8 +204,25 @@ working_papers:
     details: "2022"
     abstract: ""
 
-# Ongoing projects. Leave empty or add entries with just title + coauthors.
-work_in_progress: []
+# Ongoing projects (title + details is enough).
+work_in_progress:
+  - title: "A randomised evaluation of a generative artificial intelligence (AI) tool on young jobseekers in South Africa"
+    details: "Funded by Schmidt Sciences"
+
+  - title: "Household survey data collection in selected African countries on AI awareness, perceptions, and adoption"
+    details: "Funded by the International Development Research Centre and the United Kingdom’s Foreign, Commonwealth and Development Office"
+
+  - title: "A survey of South African firms on constraints to the adoption of a government wage subsidy"
+    details: "Funded by CAPES"
+
+  - title: "The labour market effects of South Africa’s National Minimum Wage"
+    details: "Funded by South Africa’s Department of Employment and Labour"
+
+  - title: "High unemployment and low informality in South Africa"
+    details: "Funded by the United Kingdom’s International Economic Partnership programme"
+
+  - title: "Job reallocation in Rwanda’s formal economy"
+    details: "Funded by the International Growth Centre"
 
 policy_reports:
   - title: "Measuring the impacts of the 2024 National Minimum Wage increase"
@@ -233,9 +267,9 @@ policy_reports:
     details: "2022"
     abstract: ""
 
-  - title: "South Africa COVID-19 country report"
+  - title: "Impact on vulnerable groups (Chapter 5.3), South Africa COVID-19 Country Report"
     url: https://www.dpme.gov.za/Documents/SA%20COVID-19%20Report.pdf
-    coauthors: [Haroon Bhorat, Ben Stanwix]
+    coauthors: [C. Vogel, G. Maree, Ben Stanwix, Haroon Bhorat, T. Sodi, E. Ubomba-Jaswa, S. Drimie, X. Mbhenyane, E. Symington, P. Adebayo, C. Ndinda]
     venue: "Report for the Department of Planning, Monitoring and Evaluation, the Government Technical Advisory Centre, and the National Research Foundation"
     details: "2021"
     abstract: ""
@@ -247,11 +281,19 @@ policy_reports:
     details: "2021"
     abstract: ""
 
-policy_briefs:
-  - title: "What we know about COVID-19 and the South African labor market"
-    url: https://resep.sun.ac.za/wp-content/uploads/2023/08/2023-08-11-Kholer-COVID-and-labour-market_WEBSITE.pdf
-    venue: "RESEP Covid-Generation Research Note, Stellenbosch University"
-    details: "2023"
+policy_papers:
+  - title: "The distribution and dynamics of South Africa’s TERS policy: Results from NIDS-CRAM Waves 1 to 5"
+    url: https://cramsurvey.org/wp-content/uploads/2021/07/7.-Kohler-T-_-Hill-R.-2021.-The-distribution-and-dynamics-of-South-Africa%E2%80%99s-TERS-policy-Results-from-NIDS-CRAM-WAves-1-to-5.pdf
+    coauthors: [Robert Hill]
+    venue: "NIDS-CRAM Wave 5 Policy Paper"
+    details: "2021"
+    abstract: ""
+
+  - title: "A shot in the arm for South Africa – increased openness to accepting a COVID-19 vaccine: Evidence from NIDS-CRAM Waves 4 and 5"
+    url: https://cramsurvey.org/wp-content/uploads/2021/07/2.-Burger-R.-Maughan-Brown-M.-Kohler-T.-English-R.-_-Tameris-M.-2021-Increased-openness-to-accepting-a-COVID-19-vaccine-is-a-shot-in-the-arm-for-South-Africa-Evidence-from-the-NIDS-CRAM-Wave-5-Survey.pdf
+    coauthors: [Ronelle Burger, Brendan Maughan-Brown, René English, Michele Tameris]
+    venue: "NIDS-CRAM Wave 5 Policy Paper"
+    details: "2021"
     abstract: ""
 
   - title: "COVID-19 vaccine hesitancy in South Africa: Results from NIDS-CRAM Wave 4"
@@ -259,4 +301,94 @@ policy_briefs:
     coauthors: [Ronelle Burger, Alison Buttenheim, René English, Brendan Maughan-Brown, Michele Tameris]
     venue: "NIDS-CRAM Wave 4 Policy Paper"
     details: "2021"
+    abstract: ""
+
+  - title: "COVID-19 risk perceptions, preventative behavior and COVID-fatigue during a lull in the epidemic in South Africa"
+    url: https://cramsurvey.org/wp-content/uploads/2021/02/6.-Maughan-Brown-B.-Kohler-T.-Burger-R.-Rossouw-L.-Christian-C.-English-R.-2021-COVID-19-risk-perceptions-preventive-behaviour-and-COVID-fatigue-during-a-lull-in-the-epidemic-in-South-Africa.pdf
+    coauthors: [Brendan Maughan-Brown, Ronelle Burger, Carmen Christian, L. Rossouw, René English]
+    venue: "NIDS-CRAM Wave 3 Policy Paper"
+    details: "2021"
+    abstract: ""
+
+  - title: "Casting the net wider: How South Africa’s COVID-19 grant has reached the once forgotten"
+    coauthors: [Haroon Bhorat]
+    venue: "Econ3x3 Working Paper"
+    details: "2021"
+    abstract: ""
+
+  - title: "Social assistance during South Africa’s national lockdown: Examining the COVID-19 grant, changes to the Child Support Grant, and post-October policy options"
+    url: https://cramsurvey.org/wp-content/uploads/2020/09/9.-Ko%CC%88hler-T.-_-Bhorat-H.-2020-Social-assistance-during-South-Africa%E2%80%99s-national-lockdown-Examining-the-COVID-19-grant-changes-to-the-Child-Support-Grant-and-post-October-policy-options.pdf
+    coauthors: [Haroon Bhorat]
+    venue: "NIDS-CRAM Wave 2 Policy Paper No. 9"
+    details: "2020"
+    abstract: ""
+
+  - title: "Mind the gap: Examining the effects of South Africa’s national lockdown on gender wage inequality"
+    url: https://cramsurvey.org/wp-content/uploads/2020/09/7.-Hill-R.-_-Ko%CC%88hler-T.-2020-Mind-the-gap-Analysing-the-effects-of-South-Africa%E2%80%99s-national-lockdown-on-gender-wage-inequality.pdf
+    coauthors: [Robert Hill]
+    venue: "NIDS-CRAM Wave 2 Policy Paper No. 7"
+    details: "2020"
+    abstract: ""
+    links:
+      - label: Policy brief
+        url: https://cramsurvey.org/wp-content/uploads/2020/09/7.-Hill-Policy-Brief.pdf
+
+  - title: "COVID-19, social protection, and the labor market in South Africa: Are social grants being targeted at the most vulnerable?"
+    url: https://cramsurvey.org/wp-content/uploads/2020/07/K%C3%B6hler-COVID-19-social-protection-and-the-labour-market-in-South-Africa.pdf
+    coauthors: [Haroon Bhorat]
+    venue: "NIDS-CRAM Wave 1 Policy Paper No. 6"
+    details: "2020"
+    abstract: ""
+
+policy_briefs:
+  - title: "South Africa’s informality paradox and what to do about it"
+    coauthors: [Haroon Bhorat, Ben Stanwix]
+    venue: "Policy brief for the International Economic Partnership Programme"
+    details: "Forthcoming"
+    abstract: ""
+
+  - title: "An evaluation of the labour market effects of South Africa’s Social Relief of Distress grant"
+    coauthors: [Haroon Bhorat, Ben Stanwix]
+    venue: "Policy brief for the International Economic Partnership Programme"
+    details: "Forthcoming"
+    abstract: ""
+
+  - title: "The evolving returns to education in post-apartheid South Africa"
+    url: https://resep.sun.ac.za/the-evolving-returns-to-education-in-post-apartheid-south-africa/
+    venue: "RESEP Covid-Generation Policy Brief, Stellenbosch University"
+    details: "2025"
+    abstract: ""
+
+  - title: "What we know about COVID-19 and the South African labor market"
+    url: https://resep.sun.ac.za/wp-content/uploads/2023/08/2023-08-11-Kholer-COVID-and-labour-market_WEBSITE.pdf
+    venue: "RESEP Covid-Generation Research Note, Stellenbosch University"
+    details: "2023"
+    abstract: ""
+
+  - title: "Non-response rates in the Quarterly Labour Force Survey during COVID-19: A brief commentary"
+    url: https://commerce.uct.ac.za/dpru/articles/2022-06-02-policy-brief-non-response-rates-quarterly-labour-force-survey-during-covid-19-brief-commentary
+    coauthors: [Haroon Bhorat, Ben Stanwix]
+    venue: "DPRU Policy Brief 2022/56, University of Cape Town"
+    details: "2022"
+    abstract: ""
+
+  - title: "COVID-19 Vaccine Survey (CVACS) Survey 2 key findings"
+    url: https://opensaldru.uct.ac.za/handle/11090/1020
+    coauthors: [Katherine Eyal, Brendan Maughan-Brown, Alison Buttenheim, Kim Ingle, Timothy Brophy, Lindokuhle Njozela]
+    venue: "Policy brief, Southern Africa Labour and Development Research Unit, University of Cape Town"
+    details: "2022"
+    abstract: ""
+
+  - title: "South Africa’s special COVID-19 grant: A brief assessment of coverage and expenditure dynamics"
+    url: https://commerce.uct.ac.za/media/206466
+    coauthors: [Gracelin Baskaran, Haroon Bhorat]
+    venue: "DPRU Policy Brief 20/55, University of Cape Town"
+    details: "2020"
+    abstract: ""
+
+  - title: "The economics of COVID-19 in South Africa: Early impressions"
+    url: https://commerce.uct.ac.za/dpru/articles/2020-05-28-just-published-economics-covid-19-sa-early-impressions
+    coauthors: [Haroon Bhorat, Morne Oosthuizen, Ben Stanwix, Francois Steenkamp, A. Thornton]
+    venue: "DPRU Policy Brief 20/54, University of Cape Town"
+    details: "2020"
     abstract: ""

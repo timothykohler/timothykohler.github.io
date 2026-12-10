@@ -10,10 +10,17 @@ redirect_from:
 
 {% assign r = site.data.research %}
 
-<p>Alongside academic research, I regularly advise government and multilateral institutions. Below are reports and policy notes from that work.</p>
+<nav class="section-jump">
+  <a href="#reports">Policy reports</a>
+  <a href="#papers">Policy papers</a>
+  <a href="#briefs">Policy briefs and research notes</a>
+</nav>
 
 <h2 id="reports">Policy reports</h2>
 {% for item in r.policy_reports %}{% include research-item.html item=item %}{% endfor %}
 
-<h2 id="briefs">Policy papers and research notes</h2>
+<h2 id="papers">Policy papers</h2>
+{% for item in r.policy_papers %}{% include research-item.html item=item %}{% endfor %}
+
+<h2 id="briefs">Policy briefs and research notes</h2>
 {% for item in r.policy_briefs %}{% include research-item.html item=item %}{% endfor %}
