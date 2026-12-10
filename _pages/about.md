@@ -21,7 +21,7 @@ I received my PhD from UCT in 2024. My [thesis](http://hdl.handle.net/11427/4099
 * [Watts happening to work? The labour market effects of South Africa's electricity crisis](https://doi.org/10.1016/j.eneco.2024.108119) (with Haroon Bhorat). *Energy Economics*, 2025.
 * [Automation and inequality within firms: Evidence from South Africa](https://doi.org/10.35188/UNU-WIDER/2026/736-7) (with Rafael de la Vega, Antonio Martins-Neto, and Siphelele Ngidi). *WIDER Working Paper*, 2026.
 
-See all my [research](/research/) and [policy work](/policy/), or download my [CV](/files/tim-kohler-cv-oct2026.pdf).
+See all my [research](/research/) and [policy work](/policy/), or download my [CV](/files/tim-kohler-cv-dec2026.pdf).
 
 ## Contact
 

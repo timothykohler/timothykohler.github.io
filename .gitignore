@@ -6,3 +6,10 @@ _site/
 Gemfile.lock
 vendor/
 .bundle/
+
+# LaTeX build files (keep CV sources out of the public site)
+files/*.aux
+files/*.log
+files/*.out
+files/*.synctex.gz
+files/*.tex
